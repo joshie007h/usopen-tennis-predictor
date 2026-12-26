@@ -2,8 +2,7 @@
 
 ## Goal
 Statistical model that predicts US Open outcomes from real historical ATP data, plus a head-to-head
-win-probability tool (type two names, get percentages). Built for a sports analytics / finance-recruiting
-portfolio context; the user prefers concise, procedural output over conceptual fluff.
+win-probability tool (type two names, get percentages).
 
 ## Files
 | File | What it is |
